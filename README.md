@@ -13,7 +13,7 @@
   <a href="https://portfolio-gsj4.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ahmeddin12/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/hamoudi_6108"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://instagram.com/ahmedin.91"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://instagram.com/ahmed.91"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://t.me/ibnuMahmud"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="mailto:ahmed01.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -29,6 +29,19 @@ I'm a full stack developer with 3 years of experience building web and mobile pr
 - 💳 Currently building [**Birr Rail**](https://github.com/ahmeddin12/birr-rail), a payment orchestration platform for Ethiopian providers
 - 🤝 Open to full-time and remote opportunities
 - 📫 Reach me at **ahmed01.dev@gmail.com**
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/ahmeddin12/birr-rail"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmeddin12&repo=birr-rail&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="birr-rail" /></a>
+  <a href="https://github.com/ahmeddin12/navora"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmeddin12&repo=navora&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="navora" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ahmeddin12/school-management-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmeddin12&repo=school-management-system&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="school-management-system" /></a>
+  <a href="https://github.com/ahmeddin12/public-safety-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmeddin12&repo=public-safety-system&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="public-safety-system" /></a>
+</p>
 
 ---
 
@@ -50,6 +63,14 @@ I'm a full stack developer with 3 years of experience building web and mobile pr
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ahmeddin12&hide_border=true&background=0D1117&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmeddin12&bg_color=0D1117&color=C9D1D9&line=F59E0B&point=FFFFFF&area=true&area_color=F59E0B&hide_border=true" alt="Contribution graph" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ahmeddin12/ahmeddin12/output/github-snake-dark.svg" alt="Contribution snake" />
 </p>
 
 <!-- Footer wave -->
