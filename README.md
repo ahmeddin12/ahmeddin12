@@ -1,23 +1,20 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ahmed+Mahmud+%F0%9F%91%8B;Full+Stack+Developer;TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+NestJS;Payments+%C2%B7+E-commerce+%C2%B7+SaaS" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=%24+whoami;Ahmed+Mahmud+%E2%80%94+Full+Stack+Developer;TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+NestJS;Payments+%C2%B7+E-commerce+%C2%B7+SaaS" alt="Typing intro" />
 
 ### Full stack developer building payments, e-commerce and SaaS products from Addis Ababa, Ethiopia
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=black)](https://portfolio-gsj4.onrender.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmeddin12/)
 [![Email](https://img.shields.io/badge/Email-1B1B1E?style=for-the-badge&logo=gmail&logoColor=F59E0B)](mailto:ahmed01.dev@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_X_HANDLE)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/YOUR_IG_HANDLE)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_TG_HANDLE)
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### `$ cat about.md`
 
-- 💼 **3 years** building production web and mobile products with **TypeScript, React, Next.js and NestJS**, plus **Laravel** and **Django**
+- 🧑‍💻 **3 years** building production web and mobile products with **TypeScript, React, Next.js and NestJS**, plus **Laravel** and **Django**
 - 🏗️ **Technical lead at Super SGS Trading**, owning the [Beleqet](https://beleqetjobs.com) product suite: jobs, e-commerce, payments and mobile apps
 - 🛒 **Full stack developer at Meri Technologies**, building multi-tenant SaaS and e-commerce products
 - 💳 Interested in **payment systems**, reliable backends and well-tested code
@@ -25,7 +22,7 @@
 
 ---
 
-### 🚀 Products I've Shipped
+### `$ ls ~/shipped`
 
 Products I've built or led in production:
 
@@ -40,7 +37,7 @@ Products I've built or led in production:
 
 ---
 
-### ⭐ Featured Projects
+### `$ ls ~/projects --featured`
 
 <table>
 <tr>
@@ -79,7 +76,7 @@ Real-time emergency alerts and responder coordination, with incident tracking an
 
 ---
 
-### 🛠️ Tech Stack
+### `$ cat stack.json`
 
 **Languages & Frontend**<br/>
 <img src="https://skillicons.dev/icons?i=ts,js,php,py,cpp,react,nextjs,tailwind,redux,vite,html,css&theme=dark" alt="Languages and frontend" />
@@ -96,8 +93,6 @@ Also: Expo (React Native) · Telegram Bots & Mini Apps · Chapa & Telebirr · Tu
 
 <div align="center">
 
-### 🤝 Let's Connect
-
-Open to full-time and remote roles · [ahmed01.dev@gmail.com](mailto:ahmed01.dev@gmail.com)
+**`$ ./contact.sh`** · [ahmed01.dev@gmail.com](mailto:ahmed01.dev@gmail.com) · Open to full-time and remote roles
 
 </div>
