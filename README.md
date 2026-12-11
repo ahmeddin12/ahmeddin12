@@ -96,7 +96,7 @@ Real-time emergency alerts and responder coordination, with incident tracking an
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ahmeddin12/ahmeddin12/output/github-snake-dark.svg" alt="Contribution snake" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmeddin12&bg_color=0D1117&color=C9D1D9&line=F59E0B&point=FFFFFF&area=true&area_color=F59E0B&hide_border=true" alt="Contribution graph" />
 </p>
 
 <!-- Footer wave -->
