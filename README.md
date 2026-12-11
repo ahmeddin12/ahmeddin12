@@ -1,19 +1,19 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:F59E0B&height=200&section=header&text=Ahmed%20Mahmud&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60" alt="Ahmed Mahmud banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:F59E0B&height=200&section=header&text=Ahmed%20Mahmud&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60" alt="Ahmed Mahmud banner" />
 </p>
 
 <!-- Typing line -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=560&lines=TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+NestJS;Payments+%C2%B7+E-commerce+%C2%B7+SaaS;Based+in+Addis+Ababa%2C+Ethiopia" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=500&lines=TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+NestJS;Payments+%C2%B7+E-commerce+%C2%B7+SaaS;Based+in+Addis+Ababa%2C+Ethiopia" alt="Typing intro" />
 </p>
 
 <!-- Social badges -->
 <p align="center">
-  <a href="https://portfolio-gsj4.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://ahmed-mahmud.vercel.app"><img src="https://img.shields.io/badge/Portfolio-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ahmeddin12/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/hamoudi_6108"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://instagram.com/ahmed.91"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://instagram.com/YOUR_IG_HANDLE"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://t.me/ibnuMahmud"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="mailto:ahmed01.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -34,14 +34,40 @@ I'm a full stack developer with 3 years of experience building web and mobile pr
 
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/ahmeddin12/birr-rail"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmeddin12&repo=birr-rail&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="birr-rail" /></a>
-  <a href="https://github.com/ahmeddin12/navora"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmeddin12&repo=navora&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="navora" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/ahmeddin12/school-management-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmeddin12&repo=school-management-system&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="school-management-system" /></a>
-  <a href="https://github.com/ahmeddin12/public-safety-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmeddin12&repo=public-safety-system&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="public-safety-system" /></a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[💳 Birr Rail](https://github.com/ahmeddin12/birr-rail)**<br/>
+Payment orchestration platform for Ethiopian providers: one API for payments, webhooks, a double-entry ledger and reconciliation, with 1,390+ automated tests.<br/><br/>
+`NestJS` `Next.js` `PostgreSQL` `Prisma` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+**[🗺️ Navora](https://github.com/ahmeddin12/navora)**<br/>
+Trip planner with drag-and-drop itineraries on interactive maps, GitHub sign-in and image uploads.<br/><br/>
+`Next.js` `TypeScript` `Prisma` `Auth.js` `Leaflet`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[🏫 School Management System](https://github.com/ahmeddin12/school-management-system)** · [Live](https://school-management-system-navy-ten.vercel.app)<br/>
+Role-based dashboards for admins, teachers and students, with grading rules, notifications and charts.<br/><br/>
+`Next.js` `PostgreSQL` `Prisma` `NextAuth.js`
+
+</td>
+<td width="50%" valign="top">
+
+**[🚨 Public Safety System](https://github.com/ahmeddin12/public-safety-system)**<br/>
+Real-time emergency alerts and responder coordination, with incident tracking and a commander dashboard.<br/><br/>
+`React` `Express` `PostgreSQL` `Socket.io` `JWT`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -57,8 +83,12 @@ I'm a full stack developer with 3 years of experience building web and mobile pr
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmeddin12&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmeddin12&layout=compact&hide_border=true&bg_color=0D1117&title_color=F59E0B&text_color=C9D1D9" alt="Top languages" />
+  <img src="https://raw.githubusercontent.com/ahmeddin12/ahmeddin12/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details and contributions" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://raw.githubusercontent.com/ahmeddin12/ahmeddin12/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
+  <img height="180" src="https://raw.githubusercontent.com/ahmeddin12/ahmeddin12/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" />
 </p>
 
 <p align="center">
@@ -66,12 +96,10 @@ I'm a full stack developer with 3 years of experience building web and mobile pr
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmeddin12&bg_color=0D1117&color=C9D1D9&line=F59E0B&point=FFFFFF&area=true&area_color=F59E0B&hide_border=true" alt="Contribution graph" />
+  <img src="https://raw.githubusercontent.com/ahmeddin12/ahmeddin12/output/github-snake-dark.svg" alt="Contribution snake" />
 </p>
-
-
 
 <!-- Footer wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,100:0D1117&height=100&section=footer" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,100:0D1117&height=100&section=footer" alt="Footer" />
 </p>
